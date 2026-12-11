@@ -6,6 +6,8 @@ PowerPlus 是一个电动车电池管理交互原型，将电池监测、移动�
 
 ## Try the demo
 
+[Open the public demo](https://powerplus-ev-demo.mingxinxie777518.chatgpt.site/)
+
 Choose **Enter Demo** to use a fictional account and a sample battery.
 
 - **Battery Health** shows voltage, temperature, capacity, estimated range, and charge cycles.
