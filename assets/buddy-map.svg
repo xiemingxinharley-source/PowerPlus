@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 700">
+ <defs>
+  <pattern id="blocks" width="86" height="70" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)">
+   <path fill="#172825" d="M7 5h30v18H7zM43 5h34v18H43zM8 30h22v32H8zM35 30h42v14H35zM35 49h42v14H35z"/>
+   <path fill="none" stroke="#29423c" stroke-width="2" d="M0 0h86v70H0zM0 26h86M32 26v44M40 0v26M32 46h54"/>
+  </pattern>
+ </defs>
+ <path fill="#101c1e" d="M0 0h430v700H0z"/>
+ <path fill="url(#blocks)" d="M0 0h430v700H0z"/>
+ <path fill="#132d29" stroke="#293e39" stroke-width="3" d="m0 383 82-45 42 49-41 57L0 464zm287 48 86-41 57 32v98l-88 9zm32-272 66-28 45 31v65l-82 5z"/>
+ <path fill="#0d191f" stroke="#2b4542" stroke-width="4" d="M0 532c80-17 112 13 163 47 67 45 143 42 267 5v116H0z"/>
+ <g fill="none" stroke="#344b45" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-25 331c52-6 73-55 121-79 74-35 103-20 178-54 79-37 110-59 180-67"/>
+  <path d="M20-19c20 64 86 87 130 123 62 52 60 101 92 153 40 67 128 73 209 110"/>
+  <path d="M-34 504c65-37 132-23 180-64 40-35 41-79 84-110 46-33 128-44 227-77"/>
+  <path d="m110 669 33-127 62-61 100-48 37-105 86-102"/>
+ </g>
+ <g fill="none" stroke="#213832" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-25 331c52-6 73-55 121-79 74-35 103-20 178-54 79-37 110-59 180-67"/>
+  <path d="M20-19c20 64 86 87 130 123 62 52 60 101 92 153 40 67 128 73 209 110"/>
+  <path d="M-34 504c65-37 132-23 180-64 40-35 41-79 84-110 46-33 128-44 227-77"/>
+  <path d="m110 669 33-127 62-61 100-48 37-105 86-102"/>
+ </g>
+ <g fill="#7c9992" font-family="Arial" font-size="10" letter-spacing="1"><text x="65" y="207">OLYMPIC</text><text x="269" y="304">KOWLOON</text><text x="120" y="505">WEST KOWLOON</text><text x="211" y="646">VICTORIA HARBOUR</text></g>
+</svg>
